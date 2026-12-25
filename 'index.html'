@@ -1,0 +1,17 @@
+<!DocTYPE html>
+<html>
+<head>
+<title> Quickcalc </title>
+</head>
+<body>
+<h1> Welcome to Quickcalc!</h1>
+<input type="number" id="a" placeholder="first number">
+<input type="number" id="b" placeholder="second number">
+<button
+onclick="document.getElementById('result').innerHT
+ML=number(document.getElementById('a').value)
++Number(document.getElementById('b').value)">Add</
+button>
+<h2 id="result"></h2>
+</body>
+<\html>
